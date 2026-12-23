@@ -1,6 +1,6 @@
 <div align="center">
  
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:010409,50:0D1117,100:0F3A5F&height=200&section=header&text=Saugat%20Sapkota&fontSize=48&fontColor=ffffff&fontAlignY=36" width="100%" alt="Saugat Sapkota" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:010409,50:0D1117,100:0F3A5F&height=160&section=header&text=Saugat%20Sapkota&fontSize=34&fontColor=ffffff&fontAlignY=38" width="100%" alt="Saugat Sapkota" />
  
 </div>
  
@@ -20,12 +20,9 @@ contact@saugatsapkota1.com.np
 05797e834df16b0f0139287cd59bba577cad73f62c029faaa7790b83f55e615376
 ```
  
- 
 </div>
  
 ---
- 
-
  
 <h2 align="center">📊 GitHub Activity</h2>
  
@@ -36,6 +33,7 @@ contact@saugatsapkota1.com.np
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=saugat-sapkota-2&theme=github_dark&hide_border=true&layout=compact" alt="Top languages" />
  
 </div>
+ 
 <h2 align="center">💻 Tech Stack</h2>
  
 <div align="center">
