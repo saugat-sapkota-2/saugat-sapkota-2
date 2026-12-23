@@ -1,12 +1,57 @@
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:contact@saugatsapkota1.com.np) 
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/saugata.sapakota.2025) 
-
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat&logo=php&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white)
-
-# 📊 GitHub Stats:
-![](https://streak-stats.demolab.com/?user=saugat-sapkota-2&theme=gruvbox&hide_border=false)<br>
-
-
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=saugat-sapkota-2&theme=gruvbox&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<div align="center">
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:010409,50:0D1117,100:0F3A5F&height=200&section=header&text=Saugat%20Sapkota&fontSize=48&fontColor=ffffff&fontAlignY=36" width="100%" alt="Saugat Sapkota" />
+ 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=600&lines=Web+Development;PHP+%C2%B7+MySQL+%C2%B7+JavaScript;Python+%C2%B7+HTML+%C2%B7+CSS+%C2%B7+Figma" alt="Web development with PHP, MySQL, JavaScript, Python, HTML, CSS and Figma" />
+ 
+[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:contact@saugatsapkota1.com.np)
+[![Session](https://img.shields.io/badge/Session-0D1117?style=for-the-badge&logo=session&logoColor=00F782)](https://getsession.org)
+ 
+</div>
+ 
+<div align="center">
+ 
+### 📬 Contact
+ 
+<img src="https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+ 
+```text
+contact@saugatsapkota1.com.np
+```
+ 
+<sub><a href="mailto:contact@saugatsapkota1.com.np">Send an email</a></sub>
+ 
+<img src="https://img.shields.io/badge/SESSION_ID-0D1117?style=for-the-badge&logo=session&logoColor=white" alt="Session ID" />
+ 
+```text
+05797e834df16b0f0139287cd59bba577cad73f62c029faaa7790b83f55e615376
+```
+ 
+<sub>Copy the ID and start a new message in <a href="https://getsession.org">Session</a></sub>
+ 
+</div>
+ 
+---
+ 
+<h2 align="center">💻 Tech Stack</h2>
+ 
+<div align="center">
+ 
+<img src="https://skillicons.dev/icons?i=python,php,js,html,css,mysql,figma&theme=dark" alt="Python, PHP, JavaScript, HTML, CSS, MySQL, Figma" />
+ 
+</div>
+ 
+---
+ 
+<h2 align="center">📊 GitHub Activity</h2>
+ 
+<div align="center">
+ 
+<img src="https://streak-stats.demolab.com/?user=saugat-sapkota-2&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
+ 
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=saugat-sapkota-2&theme=github_dark&hide_border=true&layout=compact" alt="Top languages" />
+ 
+</div>
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:010409,50:0D1117,100:0F3A5F&height=100&section=footer" width="100%" alt="" />
+ 
