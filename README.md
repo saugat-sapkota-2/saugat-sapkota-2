@@ -2,8 +2,6 @@
  
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:010409,50:0D1117,100:0F3A5F&height=200&section=header&text=Saugat%20Sapkota&fontSize=48&fontColor=ffffff&fontAlignY=36" width="100%" alt="Saugat Sapkota" />
  
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=600&lines=Web+Development;PHP+%C2%B7+MySQL+%C2%B7+JavaScript;Python+%C2%B7+HTML+%C2%B7+CSS+%C2%B7+Figma" alt="Web development with PHP, MySQL, JavaScript, Python, HTML, CSS and Figma" />
- 
 </div>
  
 <div align="center">
